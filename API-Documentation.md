@@ -22,7 +22,17 @@ will return user token and account id.
 ***
 
 ## Account Create
-
+POST `/gatekeeper/v1/accounts` with access token
+Body:
+```
+{
+  "account": {
+  	"username": "test",
+  	"password": "test",
+  	"email": "test@test.com",
+  }
+}
+```
 
 ***
 ##  User
