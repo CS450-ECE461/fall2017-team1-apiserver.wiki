@@ -18,3 +18,47 @@ will return user token and account id.
     "refresh_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9....EfPCxzbjGGZIuv2sIBU"
 }
 ```
+
+***
+
+## Account Create
+
+
+***
+##  User
+
+GET `/user/:id` returns complete user model
+```
+{
+    "_id" : ObjectId(),
+    "firstName" : <String>,
+    "lastName" : <String>,
+    "email" : "<String>,
+    "gender" : <String>,
+    "bio" : <String>,
+    "homeAddress" : <String>,
+    "status" : <String>,
+    "birthday" : ISODate,
+    "dog" : [ 
+        {
+            "firstName" : <String>,
+            "lastName" : <String>,
+            "bio" : <String>,
+            "gender" : <String>,
+            "breed" : <String>,
+            "birthday" : ISODate,
+            "size" : <String>,
+            "fixed" : <String>,
+            "_id" : ObjectId,
+            "vetVerification" : [String] 
+        }]  
+}
+```
+
+PUT `/user/:id` 
+Body: any property you want updated
+``` 
+{
+  "property":"new value"
+}
+```
