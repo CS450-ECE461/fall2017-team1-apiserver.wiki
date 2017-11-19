@@ -33,6 +33,31 @@ Body:
   }
 }
 ```
+which will return:
+```
+{
+    "account": {
+        "username": "",
+        "email": "",
+        "created_by": client_id,
+        "_id": "5a0fd5f3bd834b56fc5601ba",
+        "_stat": {
+            "created_at": "2017-11-18T06:40:51.755Z"
+        },
+        "scope": [],
+        "enabled": true
+    }
+}
+```
+under the hood, this'll create a user with the same _id as the account, 
+and the front end will send off a `PUT` request:
+```
+{
+    "firstName" : <String>,
+    "lastName" : <String>,
+}
+```
+that'll update the user with the information from the registration form
 
 ***
 ##  User
