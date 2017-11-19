@@ -41,6 +41,7 @@ GET `/user/:id` returns complete user model
 ```
 {
     "_id" : ObjectId(),
+    "matchCriteriaId": {ObjectId(), ref: MatchCriteria},
     "firstName" : <String>,
     "lastName" : <String>,
     "email" : "<String>,
@@ -70,5 +71,19 @@ Body: any property you want updated
 ``` 
 {
   "property":"new value"
+}
+```
+
+PUT `/user/:id/criteria`
+Update the match criteria
+```
+{
+    "minAgeOfDog": <Number>,
+    "maxAgeOfDog": <Number>,
+    "dogSizeC": <String>,
+    "vetVerificationC": <Boolean>,
+    "statusC": <String>,
+    "locationC": {String>,
+    "potentialMatchesQueue": {ObjectId(), ref: User}
 }
 ```
