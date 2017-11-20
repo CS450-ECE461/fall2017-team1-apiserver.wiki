@@ -100,7 +100,7 @@ Body: any property you want updated
 ```
 
 Get/PUT `/user/:id/criteria`
-Get or Update the match criteria
+Get or Update the match criteria.
 ```
 {
     "minAgeOfDog": <Number>,
@@ -113,6 +113,8 @@ Get or Update the match criteria
     "potentialMatchesQueue": {ObjectId(), ref: User} (not updatable) 
 }
 ```
+put /user/:id/criteriaStatus
+Update only the status for the matching criteria.
 ***
 ##  Friend
 
