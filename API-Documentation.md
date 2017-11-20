@@ -112,3 +112,43 @@ Update the match criteria
     "potentialMatchesQueue": {ObjectId(), ref: User}
 }
 ```
+***
+##  Friend
+
+`GET /v1/friend/:id`, where `:id` is the users id (i.e 5a069b13bd9143509882c584) returns array of users 
+```
+[
+    {
+        "_id": "5a127a56faf0225d2cc3d5f1",
+        "user1": "5a069b13bd9143509882c584",
+        "user2": "5a069b13bd9143509882c581",
+        "__v": 0
+    },
+    {
+        "_id": "5a127a56faf0225d2cc3d5f2",
+        "user1": "5a069b13bd9143509882c584",
+        "user2": "5a069b13bd9143509882c583",
+        "__v": 0
+    }
+]
+``` 
+
+to create a user:
+`POST /v1/friend/:id`, where `:id` is the users id (i.e 5a069b13bd9143509882c584)
+request body where "user2" is the id of the user you want to create a friendship with
+```
+{
+	"user2": "5a069b13bd9143509882c585"
+}
+```
+returns:
+```
+{
+    "__v": 0,
+    "user1": "5a069b13bd9143509882c584",
+    "user2": "5a069b13bd9143509882c585",
+    "_id": "5a127e60e6099061c3703d64"
+}
+```
+
+
