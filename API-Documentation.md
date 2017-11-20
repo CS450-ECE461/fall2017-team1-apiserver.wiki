@@ -99,8 +99,8 @@ Body: any property you want updated
 }
 ```
 
-PUT `/user/:id/criteria`
-Update the match criteria
+Get/PUT `/user/:id/criteria`
+Get or Update the match criteria
 ```
 {
     "minAgeOfDog": <Number>,
@@ -109,7 +109,8 @@ Update the match criteria
     "vetVerificationC": <Boolean>,
     "statusC": <String>,
     "locationC": {String>,
-    "potentialMatchesQueue": {ObjectId(), ref: User}
+    "lastInsertedId": <Number>, (not updatable) 
+    "potentialMatchesQueue": {ObjectId(), ref: User} (not updatable) 
 }
 ```
 ***
