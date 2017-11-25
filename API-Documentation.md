@@ -153,5 +153,22 @@ returns:
     "_id": "5a127e60e6099061c3703d64"
 }
 ```
+for multiple friends, the result will be an array:
+```
+[
+    {
+        "_id": "5a19bd5d71ecec063adc2324",
+        "user1": "5a069b13bd9143509882c584",
+        "user2": "5a069b13bd9143509882c581",
+        "__v": 0
+    },
+    {
+        "_id": "5a19bd5d71ecec063adc2325",
+        "user1": "5a069b13bd9143509882c584",
+        "user2": "5a069b13bd9143509882c583",
+        "__v": 0
+    }
+]
+```
 
 
