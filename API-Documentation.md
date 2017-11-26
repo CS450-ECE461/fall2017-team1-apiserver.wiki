@@ -170,5 +170,51 @@ for multiple friends, the result will be an array:
     }
 ]
 ```
+***
+##  Messages
+
+`GET /v1/messages/5a069b13bd9143509882c581?userId=5a069b13bd9143509882c583` where `?userId` is a query parameter of the user that you're retrieving the messages from. 
+Results: an array of message objects between you and that user
+```
+[
+    {
+        "_id": "5a1b1e2406d9ed14db545533",
+        "message": "hello",
+        "timeStamp": "2017-12-27T11:34:00.000Z",
+        "to": "5a069b13bd9143509882c581",
+        "from": "5a069b13bd9143509882c583",
+        "__v": 0
+    },
+    {
+        "_id": "5a1b1e2406d9ed14db545534",
+        "message": "why hello",
+        "timeStamp": "2017-12-27T11:45:00.000Z",
+        "to": "5a069b13bd9143509882c583",
+        "from": "5a069b13bd9143509882c581",
+        "__v": 0
+    },
+    .
+    .
+    .
+    {
+        "_id": "5a1b1e2406d9ed14db545535",
+        "message": "Lovely weather isnt it?",
+        "timeStamp": "2017-12-27T12:04:00.000Z",
+        "to": "5a069b13bd9143509882c581",
+        "from": "5a069b13bd9143509882c583",
+        "__v": 0
+    }
+]
+```
+`POST /v1/messages/:id`, where `:id` is the id of sender (i.e, 5a069b13bd9143509882c581)
+Body:
+```
+{
+	"to":"5a069b13bd9143509882c583", 
+	"message":"new message"
+}
+``` 
+Result will be a `201 Created`
+
 
 
