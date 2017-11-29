@@ -86,7 +86,7 @@ GET `/user/:id` returns complete user model
             "size" : <String>,
             "fixed" : <String>,
             "_id" : ObjectId,
-            "vetVerification" : [String] 
+            "vetVerification" : Boolean
         }]  
 }
 ```
