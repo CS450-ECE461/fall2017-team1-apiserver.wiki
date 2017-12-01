@@ -29,7 +29,7 @@ Body:
   "account": {
   	"username": "test",
   	"password": "test",
-  	"email": "test@test.com",
+  	"email": "test@test.com"
   }
 }
 ```
