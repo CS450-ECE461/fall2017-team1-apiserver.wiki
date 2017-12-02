@@ -216,5 +216,19 @@ Body:
 ``` 
 Result will be a `201 Created`
 
+***
+## Matching
 
-
+`POST /v1/user/:id/match` with body of:
+```
+{
+ "id": "5a069b13bd9143509882c583",
+ "liked": Boolean // true if the user swiped right, false if user swipes right
+}
+```
+returns:
+```
+{
+  "matched": Boolean // where true indicates a match, false indicates no match
+}
+```
