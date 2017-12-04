@@ -233,7 +233,7 @@ returns:
 }
 ```
 
-## Profile Pictures
+## Profile Picture
 `POST v1/user/:id/avatar'  Ex: v1/user/5a069b13bd9143509882c581/avatar
 Include a image(or any type of file). It will return a link to the URL of the image.
 ```
