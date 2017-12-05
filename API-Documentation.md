@@ -112,6 +112,22 @@ Get or Update the match criteria.
     "lastInsertedId": <Number>, (not updatable) 
     "potentialMatchesQueue": {ObjectId(), ref: User} (not updatable) 
 }
+Example:
+```
+{
+    "minAgeOfDog": 50,
+    
+    "maxAgeOfDog": 56666665,
+    
+    "dogSizeC": "iig",
+    
+    "vetVerificationC": "true",
+    
+    "statusC": "happpppy",
+    
+    "locationC": "nearby"
+}
+
 ```
 PUT `/user/:id/criteriaStatus`
 Update only the status for the matching criteria.
