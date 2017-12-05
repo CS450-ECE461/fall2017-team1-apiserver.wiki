@@ -248,13 +248,13 @@ returns:
 ## Profile Picture
 `POST v1/user/:id/avatar`  Ex: `v1/user/5a069b13bd9143509882c581/avatar`
 Include a image(or any type of file). It will return a link to the URL of the image that has been uploaded. **POST** does not save the file properly, so just use a GET request for now.
+
+Doing a `GET` Request on `v1/user/:id/avatar` will return the URL of the image as well.
 ```
 {
     "ImageLink": "https://s3.amazonaws.com/supdog/ProfilePic1.jpeg"
 }
 ```
-Doing a `GET` Request on `v1/user/:id/avatar` will return the URL of the image as well.
-
 
 
 Same with the dog.
