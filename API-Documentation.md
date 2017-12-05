@@ -112,18 +112,19 @@ Get or Update the match criteria.
     "lastInsertedId": <Number>, (not updatable) 
     "potentialMatchesQueue": {ObjectId(), ref: User} (not updatable) 
 }
+```
 Example:
 ```
 {
-    "minAgeOfDog": 50,
+    "minAgeOfDog": 10,
     
-    "maxAgeOfDog": 56666665,
+    "maxAgeOfDog": 10,
     
-    "dogSizeC": "iig",
+    "dogSizeC": "large",
     
     "vetVerificationC": "true",
     
-    "statusC": "happpppy",
+    "statusC": "happy",
     
     "locationC": "nearby"
 }
