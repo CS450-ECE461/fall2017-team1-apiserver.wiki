@@ -109,9 +109,9 @@ Get or Update the match criteria.
     "vetVerificationC": <Boolean>,
     "statusC": <String>,
     "locationC": {String>,
-    "lastInsertedId": <Number>, (not updatable) 
-    "potentialMatchesQueue": {ObjectId(), ref: User} (not updatable) 
-}
+    "lastInsertedId": <Number>, **(not updatable)** 
+    "potentialMatchesQueue": {ObjectId(), ref: User} **(not updatable) **
+**}**
 ```
 Example:
 ```
