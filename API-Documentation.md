@@ -113,7 +113,7 @@ Get or Update the match criteria.
     "potentialMatchesQueue": {ObjectId(), ref: User} **(not updatable) **
 }
 ```
-Example:
+Example of json request:
 ```
 {
     "minAgeOfDog": 10,
