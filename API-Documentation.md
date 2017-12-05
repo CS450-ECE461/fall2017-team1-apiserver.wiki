@@ -244,7 +244,8 @@ Include a image(or any type of file). It will return a link to the URL of the im
 Doing a `GET` Request on `v1/user/:id/avatar` will return the URL of the image as well.
 
 
+
 Same with the dog.
 `POST v1/user/:id/dogs/:dogId/dogAvatar` and `GET`
-Ex: `v1/user/5a069b13bd9143509882c581/dogs/5a25bb903c3784042a06440d/dogAvatar`
+   Ex: `v1/user/5a069b13bd9143509882c581/dogs/5a25bb903c3784042a06440d/dogAvatar`
 Will return a URL to the image.
