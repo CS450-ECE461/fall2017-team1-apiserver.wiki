@@ -111,7 +111,7 @@ Get or Update the match criteria.
     "locationC": {String>,
     "lastInsertedId": <Number>, **(not updatable)** 
     "potentialMatchesQueue": {ObjectId(), ref: User} **(not updatable) **
-**}**
+}
 ```
 Example:
 ```
