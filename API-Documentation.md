@@ -117,15 +117,10 @@ Example:
 ```
 {
     "minAgeOfDog": 10,
-    
-    "maxAgeOfDog": 10,
-    
+    "maxAgeOfDog": 15,
     "dogSizeC": "large",
-    
     "vetVerificationC": "true",
-    
     "statusC": "happy",
-    
     "locationC": "nearby"
 }
 
