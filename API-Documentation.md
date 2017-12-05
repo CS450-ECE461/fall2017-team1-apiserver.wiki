@@ -107,7 +107,7 @@ Get or Update the match criteria.
     "maxAgeOfDog": <Number>,
     "dogSizeC": <String>,
     "vetVerificationC": <Boolean>,
-    "statusC": <String>,
+    "status": <String>,
     "locationC": {String>,
     "lastInsertedId": <Number>, **(not updatable)** 
     "potentialMatchesQueue": {ObjectId(), ref: User} **(not updatable) **
@@ -120,7 +120,7 @@ Example:
     "maxAgeOfDog": 15,
     "dogSizeC": "large",
     "vetVerificationC": "true",
-    "statusC": "happy",
+    "status": "happy",
     "locationC": "nearby"
 }
 
